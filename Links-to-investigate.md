@@ -5,3 +5,5 @@ http://seanmcgary.com/posts/haproxy---route-by-domain-name
 http://samos-it.com/posts/docker-multi-website-single-ip-host-haproxy.html
 http://jasonwilder.com/blog/2014/03/25/automated-nginx-reverse-proxy-for-docker/
 http://gogs.io/docs/intro/faqs.html
+http://demo.consul.io/ui/#/sfo1/nodes/sfo1-worker-1
+http://consul.io
